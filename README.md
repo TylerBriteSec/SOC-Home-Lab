@@ -2,51 +2,53 @@
 
 Welcome to my cybersecurity home lab.
 
-I am a Cybersecurity student at ECPI University documenting my journey toward becoming a SOC Analyst.
+I'm Tyler, a Cybersecurity student at ECPI University building hands-on experience in defensive security and Security Operations (SOC). This repository documents my practical labs, packet analysis investigations, and networking projects as I prepare for a Tier 1 SOC Analyst role.
 
-This repository contains hands-on investigations performed using:
+---
+
+## 🛠️ Lab Environment
 
 - Ubuntu Linux
-- VirtualBox
+- Oracle VirtualBox
 - Wireshark
 - Windows 11
 
-## Current Labs
+---
+
+## 📂 Current Labs
 
 - ✅ Lab 001 – DNS Resolution Investigation
-- ✅ Lab 002 – TCP SYN Investigation
+- ✅ Lab 002 – TCP SYN Packet Investigation
+- ✅ Lab 003 – TCP Three-Way Handshake Analysis
+- 🔄 Lab 004 – TLS Handshake Investigation *(In Progress)*
 
-## Upcoming Labs
+---
 
-- TCP Three-Way Handshake (SYN-ACK & ACK)
-- HTTP vs HTTPS
-- TLS
-- Linux Networking
-- Security Onion
-- Active Directory
-- Splunk
-
-## Technical Skills Developed
-
-Throughout my home lab, I have developed hands-on experience with:
+## 🔍 Skills Demonstrated
 
 - DNS Analysis
-- TCP Connection Analysis
-- Wireshark Packet Capture
-- Ubuntu Linux
-- Oracle VirtualBox
-- Windows 11
-- Network Traffic Investigation
-- Evidence-Based Security Analysis
-- Basic Network Troubleshooting
+- TCP/IP Fundamentals
+- TCP Three-Way Handshake Analysis
+- Packet Capture Analysis
+- Wireshark Filtering
+- Linux Fundamentals
+- Network Troubleshooting
+- Technical Documentation
 
-### Concepts Learned
+---
 
-- DNS resolves domain names into IP addresses.
-- TCP establishes reliable communication between devices.
-- A SYN packet initiates a TCP connection.
-- Analysts should base conclusions only on the available evidence.
+## 🎯 Goal
 
-## Goal
+Build practical cybersecurity experience through hands-on labs while developing the skills required for a Tier 1 SOC Analyst position.
 
-My goal is to build practical cybersecurity skills through hands-on investigations and evidence-based analysis.
+---
+
+## 📚 Currently Studying
+
+- CompTIA Security+
+- Network Protocol Analysis
+- Linux Administration
+- Threat Detection Fundamentals
+- Security Operations (SOC)
+
+Thank you for visiting my repository!
