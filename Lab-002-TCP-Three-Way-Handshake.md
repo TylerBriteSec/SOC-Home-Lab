@@ -76,4 +76,3 @@ This confirms that both the client and server successfully established a reliabl
 ## What I Learned
 
 This lab helped me understand how TCP establishes reliable communication before any application data is transmitted. I learned how to identify the SYN, SYN-ACK, and ACK packets in Wireshark and explain the purpose of each step in the connection process.<img width="1536" height="1152" alt="IMG_9415" src="https://github.com/user-attachments/assets/65be96c7-e09a-4b1e-91eb-19a2e9ba16f3" />
-<img width="1536" height="1152" alt="IMG_9415" src="https://github.com/user-attachments/assets/2e0469b0-16da-46dd-a899-9c8609f8ec43" />
