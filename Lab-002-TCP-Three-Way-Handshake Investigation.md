@@ -38,7 +38,7 @@ Encrypted Application Data observed	✅ Yes
 -
 ## Conclusion
 
-Based on the packet capture, the TCP three-way handshake completed successfully, establishing a reliable connection between the client and the server. The successful handshake allowed the session to transition into a TLS-encrypted communication, where secure data exchange began.
+Based on the packet capture, the TCP three-way handshake completed successfully, establishing a reliable connection between the client and the server. The successful handshake allowed the session to transition into a TLS-encrypted communication, where secure data exchange began. No failed retransmissions or connection errors were observed during the TCP connection establishment process.
 
 ## Skills Demonstrated
 
