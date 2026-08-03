@@ -2,9 +2,8 @@
 
 ## Objective
 
-Understand how a TCP connection is established by analyzing the three-way handshake in Wireshark.
+Determine whether a TCP connection was successfully established between the client and the remote server before encrypted communication began.
 
----
 
 ## Lab Environment
 
@@ -14,56 +13,34 @@ Understand how a TCP connection is established by analyzing the three-way handsh
 
 ---
 
-## Scenario
 
-Captured network traffic while establishing a TCP connection to observe the TCP three-way handshake.
+## Investigation
 
----
+During my investigation, I analyzed the TCP packets exchanged between the client (10.0.2.15) and the remote server (34.160.144.191) over TCP port 443 (HTTPS).
 
-## Findings
+The client initiated the connection by transmitting a SYN packet. The server acknowledged the request by returning a SYN-ACK packet. The client then completed the TCP three-way handshake by sending an ACK packet, successfully establishing a reliable TCP connection.
 
-The connection was established using the following sequence:
-
-1. SYN
-2. SYN-ACK
-3. ACK
-
-This confirms that both the client and server successfully established a reliable TCP connection before exchanging application data.
+Immediately after the connection was established, encrypted communication began with a TLS Client Hello, followed by the server's Server Hello, key exchange messages, and encrypted application data. This confirmed that the connection transitioned from TCP session establishment to a secure TLS-encrypted HTTPS session.
 
 ---
 
-## Packet Analysis
+## Evidence
 
-### Packet 1 - SYN
+Observation	Result
+Client SYN observed	✅ Yes
+Server SYN-ACK observed	✅ Yes
+Client ACK observed	✅ Yes
+TCP connection established	✅ Confirmed
+TLS Client Hello observed	✅ Yes
+TLS Server Hello observed	✅ Yes
+Encrypted Application Data observed	✅ Yes
 
-- Source: Client
-- Destination: Server
-- Purpose:
-  - Requests a new TCP connection.
+-
+## Conclusion
 
----
+Based on the packet capture, the TCP three-way handshake completed successfully, establishing a reliable connection between the client and the server. The successful handshake allowed the session to transition into a TLS-encrypted communication, where secure data exchange began.
 
-### Packet 2 - SYN-ACK
-
-- Source: Server
-- Destination: Client
-- Purpose:
-  - Acknowledges the client's request.
-  - Indicates the server is ready.
-
----
-
-### Packet 3 - ACK
-
-- Source: Client
-- Destination: Server
-- Purpose:
-  - Confirms receipt of the SYN-ACK.
-  - Completes the TCP three-way handshake.
-
----
-
-## Skills Practiced
+## Skills Demonstrated
 
 - Wireshark
 - TCP/IP
@@ -75,4 +52,4 @@ This confirms that both the client and server successfully established a reliabl
 
 ## What I Learned
 
-This lab helped me understand how TCP establishes reliable communication before any application data is transmitted. I learned how to identify the SYN, SYN-ACK, and ACK packets in Wireshark and explain the purpose of each step in the connection process.<img width="1536" height="1152" alt="IMG_9415" src="https://github.com/user-attachments/assets/65be96c7-e09a-4b1e-91eb-19a2e9ba16f3" />
+A TCP connection is not considered established after observing only a SYN packet. The connection is confirmed only after the complete sequence of SYN → SYN-ACK → ACK has occurred. Once the handshake completes, higher-level protocols such as TLS can begin secure communication.<img width="1536" height="1152" alt="IMG_9415" src="https://github.com/user-attachments/assets/65be96c7-e09a-4b1e-91eb-19a2e9ba16f3" />
