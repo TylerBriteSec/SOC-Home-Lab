@@ -1,4 +1,4 @@
-<img width="1152" height="1536" alt="dns" src="https://github.com/user-attachments/assets/d6ce1fda-ae7e-43e4-a2ca-3ee711507420" />
+
 # Lab 001 - DNS Resolution Investigation
 
 ## Objective
@@ -60,3 +60,4 @@ The packet capture showed that youtube.com successfully resolved to multiple IP 
 - Never assume.
 - Only document what the evidence proves.
 - DNS translates domain names into IP addresses.
+<img width="1152" height="1536" alt="dns" src="https://github.com/user-attachments/assets/d6ce1fda-ae7e-43e4-a2ca-3ee711507420" />
