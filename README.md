@@ -1,54 +1,50 @@
-# 🦈 SOC Home Lab
+# SOC Home Lab
 
-Welcome to my cybersecurity home lab.
+**Network traffic analysis | IT troubleshooting | Defensive security**
 
-I'm Tyler, a Cybersecurity student at ECPI University building hands-on experience in defensive security and Security Operations (SOC). This repository documents my practical labs, packet analysis investigations, and networking projects as I prepare for a Tier 1 SOC Analyst role.
+I'm Tyler Brite, a Cybersecurity student at ECPI University. This repository documents my practical home-lab investigations using Wireshark, Ubuntu Linux and VirtualBox. My focus is developing evidence-based troubleshooting skills for IT support and security operations.
 
----
+## Lab Environment
 
-## 🛠️ Lab Environment
+| Component | Tool |
+| --- | --- |
+| Host operating system | Windows 11 |
+| Virtual machine | Ubuntu Linux |
+| Virtualization | Oracle VirtualBox |
+| Packet capture and analysis | Wireshark |
+| Documentation | GitHub |
 
-- Ubuntu Linux
-- Oracle VirtualBox
-- Wireshark
-- Windows 11
+## Investigation Portfolio
 
----
+| Investigation | Status | Key findings and demonstrated skills |
+| --- | --- | --- |
+| [Lab 001 – DNS Resolution](Lab-001-DNS-Investigation.md) | Completed | Used the `dns` display filter to capture queries and responses. Verified successful domain-to-IP resolution and inspected IPv4 and IPv6 responses. |
+| [Lab 002 – TCP Three-Way Handshake](Lab-002-TCP-Three-Way-Handshake%20Investigation.md) | Completed | Identified SYN, SYN-ACK and ACK packets, confirmed a TCP connection on port 443, and observed subsequent TLS handshake messages and encrypted application traffic. |
+| [TCP Flags and Stream Analysis](TCP-Flags-and-Stream-Analysis.md) | Completed | Used the `tcp` display filter, inspected addresses and ports, analyzed SYN, ACK, FIN/ACK and RST flags, and used Follow TCP Stream to examine application traffic. |
+| Dedicated TLS Handshake Investigation | In progress | TLS Client Hello and Server Hello were observed in the TCP handshake lab; a standalone TLS investigation is still in progress. |
 
-## 📂 Current Labs
+The original DNS and TCP lab reports include the original packet-capture screenshots.
 
-- ✅ Lab 001 – DNS Resolution Investigation
-- ✅ Lab 002 – TCP SYN Packet Investigation
-- ✅ Lab 003 – TCP Three-Way Handshake Analysis
-- 🔄 Lab 004 – TLS Handshake Investigation *(In Progress)*
+## Skills Demonstrated
 
----
+- Live network packet capture and Wireshark display filtering.
+- DNS resolution, IPv4/IPv6 addressing, TCP/IP and port identification.
+- Connection establishment, termination and reset analysis.
+- TCP stream reconstruction and TLS/HTTPS protocol identification.
+- Evidence-based technical documentation and network connectivity troubleshooting.
+- Ubuntu Linux and virtual machine administration fundamentals.
 
-## 🔍 Skills Demonstrated
+## How This Relates to Service Desk and SOC Work
 
-- DNS Analysis
-- TCP/IP Fundamentals
-- TCP Three-Way Handshake Analysis
-- Packet Capture Analysis
-- Wireshark Filtering
-- Linux Fundamentals
-- Network Troubleshooting
-- Technical Documentation
+I approach investigations by identifying the reported issue, collecting relevant evidence, interpreting the results, documenting the findings and determining whether further troubleshooting or escalation is necessary.
 
----
+The DNS investigation demonstrates how to distinguish a successful name resolution from a potential DNS issue. The TCP investigations demonstrate how to check connection establishment and transition to encrypted communication. These are foundational skills for both IT support and security operations.
 
-## 🎯 Goal
+## Current Development
 
-Build practical cybersecurity experience through hands-on labs while developing the skills required for a Tier 1 SOC Analyst position.
+- CompTIA Security+ preparation
+- Network protocol analysis and Linux administration
+- IT support, incident management and documentation fundamentals
+- Threat detection fundamentals and security operations
 
----
-
-## 📚 Currently Studying
-
-- CompTIA Security+
-- Network Protocol Analysis
-- Linux Administration
-- Threat Detection Fundamentals
-- Security Operations (SOC)
-
-Thank you for visiting my repository!
+[View my GitHub profile](https://github.com/TylerBriteSec)
