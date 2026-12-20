@@ -18,10 +18,10 @@ I'm Tyler Brite, a Cybersecurity student at ECPI University. This repository doc
 
 | Investigation | Status | Key findings and demonstrated skills |
 | --- | --- | --- |
-| [Lab 001 – DNS Resolution](Lab-001-DNS-Investigation.md) | Completed | Used the `dns` display filter to capture queries and responses. Verified successful domain-to-IP resolution and inspected IPv4 and IPv6 responses. |
-| [Lab 002 – TCP Three-Way Handshake](Lab-002-TCP-Three-Way-Handshake%20Investigation.md) | Completed | Identified SYN, SYN-ACK and ACK packets, confirmed a TCP connection on port 443, and observed subsequent TLS handshake messages and encrypted application traffic. |
-| [TCP Flags and Stream Analysis](TCP-Flags-and-Stream-Analysis.md) | Completed | Used the `tcp` display filter, inspected addresses and ports, analyzed SYN, ACK, FIN/ACK and RST flags, and used Follow TCP Stream to examine application traffic. |
-| Dedicated TLS Handshake Investigation | In progress | TLS Client Hello and Server Hello were observed in the TCP handshake lab; a standalone TLS investigation is still in progress. |
+| [Lab 001 – DNS Resolution](Lab-001-DNS-Investigation.md) | ✅ Completed | Used the `dns` display filter to capture queries and responses. Verified successful domain-to-IP resolution and inspected IPv4 and IPv6 responses. |
+| [Lab 002 – TCP Three-Way Handshake](Lab-002-TCP-Three-Way-Handshake%20Investigation.md) | ✅ Completed | Identified SYN, SYN-ACK and ACK packets, confirmed a TCP connection on port 443, and observed subsequent TLS handshake messages and encrypted application traffic. |
+| [Lab 003 – TCP Flags and Stream Analysis](TCP-Flags-and-Stream-Analysis.md) | ✅ Completed | Used the `tcp` display filter, inspected addresses and ports, analyzed SYN, ACK, FIN/ACK and RST flags, and used Follow TCP Stream to examine application traffic. |
+| [Lab 004 – TLS Handshake Investigation](Lab-004-TLS-Handshake-Investigation.md) | ✅ Completed | Documented TLS Client Hello, Server Hello and encrypted application data using the existing HTTPS capture from Lab 002. |
 
 The original DNS and TCP lab reports include the original packet-capture screenshots.
 
